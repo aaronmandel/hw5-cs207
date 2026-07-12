@@ -26,4 +26,16 @@ public interface LoginUserDataAccessInterface {
      * @return the user with the given username
      */
     User get(String username);
+
+    /**
+     * Sets the username of the currently logged-in user.
+     * @param username the username of the current user, or null if no user is logged in
+     */
+    void setCurrentUsername(String username);
+
+    /**
+     * Returns the username of the currently logged-in user.
+     * @return the username of the current user, or null if no user is logged in
+     */
+    String getCurrentUsername();
 }
